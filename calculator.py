@@ -38,7 +38,7 @@ def get_operator(var) :
 
 # functions of the basic operation
 
-# function to add w numbers
+# function to add 2 numbers
 def add(a,b):
     print("the answer is : " , end="")
     print(a+b)
@@ -56,9 +56,11 @@ def mul(a,b):
 
 # function to divide 2 numbers
 def div(a,b):
-    print("the answer is : " , end="")
-    print(a/b)
-
+    if b != 0:
+        print("the answer is : " , end="")
+        print(a/b)
+    else:
+        print("cannot divide by 0")
 
 # function to get the square root of a number
 def root(a) :
